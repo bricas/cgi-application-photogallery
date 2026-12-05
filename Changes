@@ -1,5 +1,8 @@
 Revision history for Perl extension PhotoGallery.
 
+Unreleased
+    - move POD checks to xt/author so they do not run during installation
+
 0.16  Fri Mar 15 2013
     - fix Image::Magick thumbnails (Adam Bernard)
 

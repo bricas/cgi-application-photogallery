@@ -18,6 +18,9 @@ requires 'HTTP::Date';
 
 test_requires 'Test::More';
 
+# Run the author tests explicitly with: prove -l xt/author
+# POD coverage requires all graphics backends (GD, Image::Magick, Imager).
+
 feature 'GD Support',
     -default => 1,
     'GD';
